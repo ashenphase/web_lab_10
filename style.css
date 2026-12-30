@@ -1,0 +1,109 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #f5f8f4;
+    color: #173829;
+    font: 17px/1.5 Arial, sans-serif;
+}
+
+header, .actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header {
+    background: #104831;
+    color: white;
+    padding: 22px 6%;
+    font-size: 15px;
+}
+
+header span { color: #d3efdc; }
+
+main {
+    width: min(840px, 90%);
+    margin: 7vh auto;
+}
+
+h1 {
+    font: bold clamp(36px, 6vw, 56px) Georgia, serif;
+    margin: 0 0 12px;
+}
+
+h2 { font-size: 19px; }
+p, small { color: #526459; }
+p { margin: 0 0 28px; }
+
+form {
+    background: white;
+    padding: clamp(18px, 4vw, 32px);
+    border: 1px solid #d5e2d9;
+    border-radius: 16px;
+}
+
+label { font-weight: bold; }
+
+textarea {
+    display: block;
+    margin: 12px 0 22px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #aebfb4;
+    border-radius: 8px;
+    resize: vertical;
+    font: inherit;
+    outline-color: #168253;
+}
+
+button, a {
+    display: inline-block;
+    font: bold 16px Arial, sans-serif;
+    background: #137447;
+    color: white;
+    padding: 15px 26px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover, a:hover { background: #0c5434; }
+
+.source {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-style: italic;
+    color: #10673e;
+    background: #e4f2e7;
+    border-left: 4px solid #137447;
+    padding: 16px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    align-items: start;
+    column-gap: 22px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 24px;
+}
+
+th, td {
+    border: 1px solid #c6d9cd;
+    padding: 9px 14px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+th { background: #dceee2; }
+th:last-child, td:last-child { text-align: right; }
+th:last-child { width: 128px; }
